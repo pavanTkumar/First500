@@ -1,0 +1,43 @@
+COMPANY REMOTE WORK POLICY
+
+Effective Date: January 1, 2024
+
+1. ELIGIBILITY
+All full-time employees who have completed their probationary period of 90 days are eligible to apply for remote work arrangements. Part-time employees may be considered on a case-by-case basis.
+
+2. REMOTE WORK SCHEDULE
+- Employees may work remotely up to 3 days per week
+- At least 2 days per week must be spent in the office for team collaboration
+- Core working hours are 10:00 AM to 3:00 PM in the employee's local timezone
+- Flexible hours outside core time are permitted with manager approval
+
+3. EQUIPMENT AND TECHNOLOGY
+- Company will provide a laptop, monitor, and necessary software licenses
+- Employees are responsible for maintaining a stable internet connection (minimum 25 Mbps)
+- IT support is available during business hours for technical issues
+- All company equipment must be returned upon termination of employment
+
+4. WORKSPACE REQUIREMENTS
+- Employees must maintain a dedicated, quiet workspace
+- Background noise should be minimized during video calls
+- Ergonomic setup is recommended to prevent workplace injuries
+
+5. COMMUNICATION EXPECTATIONS
+- Employees must be available on Slack, Teams, or company communication tools during working hours
+- Response time for urgent messages should not exceed 30 minutes
+- Video must be enabled for all team meetings unless otherwise specified
+- Daily standup attendance is mandatory
+
+6. SECURITY AND CONFIDENTIALITY
+- All work must be conducted on company-provided devices
+- VPN must be used when accessing company resources
+- Sensitive documents must not be printed at home
+- Screen privacy filters are recommended when working in public spaces
+
+7. PERFORMANCE MANAGEMENT
+- Remote work privilege may be revoked if performance standards are not met
+- Regular check-ins with managers will occur weekly
+- Performance will be evaluated based on output and deliverables, not hours logged
+
+8. TERMINATION OF REMOTE WORK ARRANGEMENT
+The company reserves the right to terminate remote work arrangements at any time with 30 days notice if business needs change or if the employee fails to meet performance expectations.

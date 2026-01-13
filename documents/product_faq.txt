@@ -1,0 +1,56 @@
+CLOUDSTREAM ANALYTICS PLATFORM - FREQUENTLY ASKED QUESTIONS
+
+GENERAL QUESTIONS
+
+Q: What is CloudStream Analytics Platform?
+A: CloudStream Analytics is an enterprise-grade data analytics and visualization platform that enables organizations to process, analyze, and visualize large-scale data in real-time. It supports multiple data sources and provides AI-powered insights.
+
+Q: What are the system requirements?
+A: Minimum requirements include 8GB RAM, modern web browser (Chrome, Firefox, Safari, Edge), and stable internet connection with at least 10 Mbps bandwidth. For optimal performance, 16GB RAM is recommended.
+
+Q: Is there a free trial available?
+A: Yes, we offer a 14-day free trial with full access to all features. No credit card required for trial signup.
+
+FEATURES AND FUNCTIONALITY
+
+Q: What data sources are supported?
+A: CloudStream supports 50+ data sources including SQL databases (MySQL, PostgreSQL, SQL Server), NoSQL databases (MongoDB, Cassandra), cloud storage (S3, Azure Blob, GCS), and streaming sources (Kafka, Kinesis).
+
+Q: Can I create custom dashboards?
+A: Yes, our drag-and-drop dashboard builder allows you to create unlimited custom dashboards. You can add widgets, charts, tables, and metrics. Dashboards can be shared with team members with customizable permissions.
+
+Q: Does the platform support real-time analytics?
+A: Yes, CloudStream processes streaming data with latency under 5 seconds. Real-time alerts can be configured based on custom thresholds and conditions.
+
+Q: What visualization types are available?
+A: We support 25+ visualization types including bar charts, line graphs, pie charts, heat maps, scatter plots, geographic maps, and custom D3.js visualizations.
+
+SECURITY AND COMPLIANCE
+
+Q: How is data secured?
+A: All data is encrypted in transit (TLS 1.3) and at rest (AES-256). We implement role-based access control, multi-factor authentication, and audit logging for all user activities.
+
+Q: Is the platform compliant with data regulations?
+A: CloudStream is SOC 2 Type II, GDPR, and HIPAA compliant. We undergo regular third-party security audits and maintain compliance certifications.
+
+Q: Where is data stored?
+A: Data is stored in your chosen region across AWS, Azure, or GCP. We support data residency requirements and do not transfer data across regions without explicit consent.
+
+PRICING AND BILLING
+
+Q: What pricing plans are available?
+A: We offer three plans - Starter ($99/month for up to 5 users), Professional ($499/month for up to 25 users), and Enterprise (custom pricing for unlimited users with dedicated support).
+
+Q: Can I upgrade or downgrade my plan?
+A: Yes, you can change plans at any time. Upgrades take effect immediately, while downgrades apply at the next billing cycle.
+
+Q: Do you offer discounts for annual subscriptions?
+A: Yes, annual subscriptions receive a 20% discount compared to monthly billing.
+
+SUPPORT
+
+Q: What support options are available?
+A: Starter plan includes email support (48-hour response time), Professional includes chat and email (24-hour response), and Enterprise includes 24/7 phone, chat, and email support with dedicated account manager.
+
+Q: Is training provided?
+A: Yes, we provide comprehensive documentation, video tutorials, and webinars. Enterprise customers receive personalized onboarding and training sessions.

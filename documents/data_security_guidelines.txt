@@ -1,0 +1,135 @@
+DATA SECURITY GUIDELINES AND BEST PRACTICES
+
+Document Version: 3.2
+Effective Date: January 2024
+Classification: Internal
+
+1. DATA CLASSIFICATION
+
+All company data must be classified into one of four categories:
+
+PUBLIC
+- Marketing materials, press releases, public website content
+- No special handling required
+- Can be shared freely outside the organization
+
+INTERNAL
+- Internal communications, meeting notes, project plans
+- For company use only
+- Should not be shared externally without approval
+
+CONFIDENTIAL
+- Customer data, financial records, employee information
+- Restricted access on need-to-know basis
+- Requires encryption when stored or transmitted
+- Sharing requires manager approval and NDA
+
+RESTRICTED
+- Trade secrets, unreleased product designs, security credentials
+- Highest level of protection
+- Access logged and monitored
+- Requires VP-level approval for access
+
+2. DATA HANDLING PROCEDURES
+
+Storage:
+- All confidential data must be stored on company-approved systems
+- Personal devices may not store confidential or restricted data
+- Cloud storage must be company-approved (OneDrive, SharePoint, approved AWS S3 buckets)
+- Encrypt all confidential data at rest using AES-256
+
+Transmission:
+- Use encrypted channels (TLS/SSL) for all data transmission
+- Do not send confidential data via personal email accounts
+- Use approved file transfer methods (SharePoint, secure FTP)
+- Verify recipient identity before sharing sensitive information
+
+Access Control:
+- Implement least privilege principle
+- Review access permissions quarterly
+- Revoke access immediately upon role change or termination
+- Use multi-factor authentication for all systems containing confidential data
+
+3. PASSWORD REQUIREMENTS
+
+- Minimum 12 characters length
+- Must include uppercase, lowercase, numbers, and special characters
+- Cannot reuse last 10 passwords
+- Must be changed every 90 days
+- Use password manager for storing credentials
+- Never share passwords via email or chat
+
+4. INCIDENT RESPONSE
+
+If data breach or security incident occurs:
+
+Immediate Actions (within 1 hour):
+- Disconnect affected systems from network
+- Notify security team at security@company.com
+- Document all known details of the incident
+- Do not delete any logs or evidence
+
+Follow-up Actions (within 24 hours):
+- Security team will conduct investigation
+- Affected parties will be notified as required by law
+- Incident report must be filed
+- Remediation plan will be developed
+
+5. THIRD-PARTY DATA SHARING
+
+Before sharing data with vendors, partners, or contractors:
+- Verify they have signed appropriate NDA or DPA
+- Confirm they have adequate security measures
+- Share only minimum necessary data
+- Document what data was shared and with whom
+- Set data retention and deletion requirements
+
+6. DATA RETENTION AND DISPOSAL
+
+Retention Periods:
+- Financial records: 7 years
+- Employee records: 7 years after termination
+- Customer data: Duration of relationship plus 3 years
+- Marketing data: Until opt-out requested
+- Audit logs: 1 year minimum
+
+Disposal Methods:
+- Digital data: Secure deletion using approved tools (DoD 5220.22-M standard)
+- Physical documents: Cross-cut shredding
+- Hardware: Professional data destruction service with certificate
+- Backup media: Degaussing or physical destruction
+
+7. MONITORING AND COMPLIANCE
+
+- Data access is logged and monitored
+- Suspicious activity triggers automatic alerts
+- Random audits conducted quarterly
+- Annual security training mandatory for all employees
+- Violations may result in disciplinary action including termination
+
+8. REMOTE WORK SECURITY
+
+- Use company VPN when accessing company resources
+- Ensure home WiFi uses WPA3 encryption
+- Keep work and personal activities on separate devices
+- Lock screen when stepping away from computer
+- Do not allow family members to use work devices
+- Ensure workspace is private during confidential calls
+
+9. MOBILE DEVICE SECURITY
+
+- Enable device encryption
+- Set auto-lock timeout to 5 minutes maximum
+- Enable remote wipe capability
+- Report lost or stolen devices immediately
+- Keep OS and apps updated
+- Do not jailbreak or root devices
+
+10. REPORTING VIOLATIONS
+
+Employees who observe security violations must report them to:
+- Direct manager
+- Security team: security@company.com
+- Anonymous hotline: 1-800-SECURE-1
+
+Whistleblower protections apply - no retaliation for good faith reports.

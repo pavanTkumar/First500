@@ -1,0 +1,193 @@
+CLOUDSTREAM ANALYTICS PLATFORM - API DOCUMENTATION
+
+VERSION: 2.4.0
+BASE URL: https://api.cloudstream.io/v2
+
+AUTHENTICATION
+
+All API requests require authentication using API keys. Include your API key in the request header:
+Authorization: Bearer YOUR_API_KEY
+
+Rate Limits:
+- Free Tier: 100 requests per hour
+- Starter: 1,000 requests per hour
+- Professional: 10,000 requests per hour
+- Enterprise: Unlimited
+
+ENDPOINTS
+
+1. DATA SOURCES
+
+POST /datasources
+Create a new data source connection
+
+Request Body:
+{
+  "name": "string",
+  "type": "mysql|postgresql|mongodb|s3|kafka",
+  "config": {
+    "host": "string",
+    "port": "integer",
+    "database": "string",
+    "username": "string",
+    "password": "string"
+  }
+}
+
+Response: 201 Created
+{
+  "id": "ds_12345",
+  "name": "string",
+  "status": "connected",
+  "created_at": "timestamp"
+}
+
+GET /datasources
+List all data sources
+
+Response: 200 OK
+{
+  "datasources": [
+    {
+      "id": "string",
+      "name": "string",
+      "type": "string",
+      "status": "connected|disconnected"
+    }
+  ],
+  "total": "integer"
+}
+
+DELETE /datasources/{id}
+Delete a data source
+
+Response: 204 No Content
+
+2. QUERIES
+
+POST /queries/execute
+Execute a data query
+
+Request Body:
+{
+  "datasource_id": "string",
+  "query": "string",
+  "parameters": {},
+  "timeout": 30
+}
+
+Response: 200 OK
+{
+  "query_id": "qry_67890",
+  "results": [],
+  "rows_returned": "integer",
+  "execution_time_ms": "integer"
+}
+
+GET /queries/{id}
+Get query results
+
+Response: 200 OK
+{
+  "id": "string",
+  "status": "completed|running|failed",
+  "results": [],
+  "error": "string"
+}
+
+3. DASHBOARDS
+
+POST /dashboards
+Create a new dashboard
+
+Request Body:
+{
+  "name": "string",
+  "description": "string",
+  "widgets": [],
+  "refresh_interval": 60
+}
+
+Response: 201 Created
+{
+  "id": "dash_11111",
+  "name": "string",
+  "url": "string",
+  "created_at": "timestamp"
+}
+
+GET /dashboards
+List all dashboards
+
+Response: 200 OK
+{
+  "dashboards": [],
+  "total": "integer"
+}
+
+PUT /dashboards/{id}
+Update dashboard
+
+PATCH /dashboards/{id}/share
+Share dashboard with users or make public
+
+DELETE /dashboards/{id}
+Delete dashboard
+
+4. ALERTS
+
+POST /alerts
+Create a new alert rule
+
+Request Body:
+{
+  "name": "string",
+  "query_id": "string",
+  "condition": "greater_than|less_than|equals",
+  "threshold": "number",
+  "notification_channels": ["email", "slack", "webhook"]
+}
+
+Response: 201 Created
+
+GET /alerts
+List all alerts
+
+PUT /alerts/{id}
+Update alert rule
+
+DELETE /alerts/{id}
+Delete alert
+
+ERROR CODES
+
+400 Bad Request - Invalid request parameters
+401 Unauthorized - Missing or invalid API key
+403 Forbidden - Insufficient permissions
+404 Not Found - Resource does not exist
+429 Too Many Requests - Rate limit exceeded
+500 Internal Server Error - Server error
+503 Service Unavailable - Temporary service disruption
+
+WEBHOOKS
+
+Configure webhooks to receive real-time notifications for events:
+- query.completed
+- alert.triggered
+- datasource.connected
+- datasource.failed
+
+Webhook payload format:
+{
+  "event": "string",
+  "timestamp": "ISO8601",
+  "data": {}
+}
+
+SDKS AND LIBRARIES
+
+Official SDKs available:
+- Python: pip install cloudstream-sdk
+- JavaScript: npm install @cloudstream/sdk
+- Java: Maven dependency available
+- Go: go get github.com/cloudstream/sdk-go
